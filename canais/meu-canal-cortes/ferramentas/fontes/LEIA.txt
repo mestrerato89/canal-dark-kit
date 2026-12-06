@@ -1,0 +1,3 @@
+Coloque aqui Montserrat-Bold.ttf e Montserrat-Black.ttf (fonte livre, licença SIL OFL).
+Download oficial: https://fonts.google.com/specimen/Montserrat
+O prompt de instalação baixa sozinho de https://github.com/JulietaUla/Montserrat (pasta fonts/ttf)

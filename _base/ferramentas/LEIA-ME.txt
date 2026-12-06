@@ -1,0 +1,13 @@
+Ferramentas comuns a todos os canais.
+
+Defina antes a pasta do episódio:  set EPISODIO=<PASTA_DO_PROJETO>\canais\<canal>\episodios\<epNN-tema>
+(PowerShell: $env:EPISODIO="...")
+
+1. python prep_narration.py <roteiro-<tema>.md>  -> producao\audio\sections.json e narration.txt
+2. python -E -P tts_kokoro.py [voz] [velocidade]  -> voz Kokoro (padrão am_michael) em producao\audio\sec-XX.wav
+3. C:\estudio-criativos\venv\Scripts\python.exe build_audio.py   -> junta as seções e gera os tempos por palavra (Whisper; o faster-whisper 1.2.1 está no venv do estúdio. O antigo %TEMP%\fw foi limpo pelo Windows: não use mais) (corrigido em 11/11)
+3a. Confira words.json contra narration.txt (difflib): se faltar um nome inteiro, re-transcreva só o trecho (ffmpeg -ss/-to, áudio como array NumPy float32) e insira as palavras pelo CONTEÚDO, com os tempos do trecho (11/11)
+3b. python -I corrige_nomes.py [nomes extras]  -> acerta a grafia dos nomes próprios em words.json (legenda); rode ANTES do tighten
+4. python tighten.py <seg> <pasta-do-projeto-hyperframes>  -> voz-cortada.wav e words-cut.json (pausas de no máximo 0,16 s / 0,36 s)
+Depois: copie producao\longo e producao\shorts do episódio anterior como modelo (tools\build_longo2.py, roteiro_edicao.py, build_short.py).
+Os arquivos intermediários (sec-XX.wav, narration.wav) vão para a Lixeira depois de conferir a voz cortada e o words-cut.json (sem a narration.wav, o tighten não roda de novo).

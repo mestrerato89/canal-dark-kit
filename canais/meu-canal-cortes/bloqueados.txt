@@ -1,0 +1,2 @@
+# Um criador por linha (nome igual ao usado em fontes.csv). Quem estiver aqui NUNCA é cortado.
+# Ponha aqui quem proíbe cortes ou pediu remoção.

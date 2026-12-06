@@ -1,0 +1,50 @@
+# ===== SEGREDOS (nunca sobem) =====
+_base/chaves/
+**/chaves/
+*.token
+*token*.json
+*client_secret*
+*.expirado
+.env
+.env.*
+*cookie*
+*.pem
+*.key
+
+# ===== MÍDIA (pesada / gerada / de terceiros) =====
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.psd
+*.zip
+*.onnx
+
+# ===== GERADOS =====
+*.log
+*.vtt
+*.ass
+**/renders/
+__pycache__/
+*.pyc
+**/producao/**/*.html
+**/hyperframes/
+node_modules/
+.lixeira/
+**/Lixeira/
+**/lixeira/
+
+# ===== SISTEMA =====
+Thumbs.db
+desktop.ini
+.DS_Store

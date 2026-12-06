@@ -1,0 +1,4 @@
+{
+  "_como": "facecam de cada criador: [x, y, largura, altura] em fração do quadro (0 a 1). Olhe um quadro da live (ffmpeg -ss 600 -i live.mp4 -frames:v 1 q.png) e meça.",
+  "Exemplo Streamer": [0.74, 0.02, 0.24, 0.27]
+}

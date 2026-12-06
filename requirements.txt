@@ -1,0 +1,16 @@
+# Venv do estúdio (C:\estudio-criativos\venv) - instale um por vez, ver LEIA-ME.md seção 3
+faster-whisper
+numpy
+scipy
+pillow
+requests
+opencv-python
+yt-dlp
+gallery-dl
+scenedetect[opencv]
+auto-editor
+rembg[cpu,cli]
+
+# Python do sistema (NÃO no venv):
+#   kokoro soundfile numpy
+#   google-api-python-client google-auth-oauthlib google-auth-httplib2
